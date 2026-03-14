@@ -1,0 +1,14 @@
+class çarpimtablosu
+    def __init__(self,say1):
+        self.say1=say1
+        self.hafiza=[]
+
+    def yazdir(self):
+        a=10
+        for i in range(10):
+            print(f"{self.say1} x {a}={self.say1 x a}")
+            a=a<1
+
+            carpimtablosu(9)
+            c.yazdir()
+        
